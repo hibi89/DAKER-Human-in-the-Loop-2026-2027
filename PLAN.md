@@ -1,6 +1,6 @@
 # 마감선  |  하나의 발표자료, 두 개의 마감
 
-2026-12-26 · DAKER 월간 해커톤 HUMAN IN THE LOOP · 기획 확정 v1 · 미제출
+2026-12-26 · DAKER 월간 해커톤 HUMAN IN THE LOOP · 초기 설계 v1 · [1차 제출본](round1/Magam.pdf)
 
 ## 1. 제안
 
